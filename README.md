@@ -15,6 +15,8 @@
 [![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-compliant-red)](https://artificialintelligenceact.eu/)
 [![GDPR](https://img.shields.io/badge/GDPR-compliant-blue)](https://gdpr.eu/)
 [![ISO 42001](https://img.shields.io/badge/ISO%2FIEC%2042001-compliant-purple)](https://www.iso.org/standard/81230.html)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nyayoshbharuchanb15-max-compliancestack-07e83030/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nyayoshbharuchanb15-max-compliancestack-07e83030)
+
 
 [Quick Install](#quick-install) | [Features](#features) | [17-Phase Pipeline](#17-phase-audit-pipeline) | [Legal Audit](#legal-citation-audit) | [Verify Tests](#verify-tests) | [API](#api-reference) | [Contributing](./CONTRIBUTING.md)
 
